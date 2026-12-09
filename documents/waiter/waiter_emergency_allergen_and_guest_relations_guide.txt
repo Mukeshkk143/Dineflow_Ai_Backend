@@ -1,0 +1,267 @@
+================================================================================
+                    DINEFLOW GOURMET RESTAURANT & BISTRO
+        WAITER GUIDE: ALLERGEN SAFETY, GUEST RELATIONS & CRISIS PROTOCOLS
+================================================================================
+Document Reference: DF-WTR-EMRG-2026-V1
+Classification: Mandatory Operations & Safety Manual — Front of House (FOH)
+Target Audience: All Floor Staff, Station Waiters, Runners, and Floor Captains
+Effective Date: November 1, 2026
+
+--------------------------------------------------------------------------------
+TABLE OF CONTENTS
+--------------------------------------------------------------------------------
+1.  Critical Allergen Safety & Cross-Contact Prevention
+2.  The "Golden Allergen Rule" & Kitchen Notification Sequence
+3.  Managing Kitchen Delays & Rush-Hour Service Bottlenecks
+4.  Guest Complaint Resolution: The L.A.S.T. Framework
+5.  Food & Beverage Spills, Table Accidental Stains & Breakage
+6.  VIP Patron Protocols & Private Dining Room (PDR) Etiquette
+7.  Responsible Alcohol Service, Intoxication & De-Escalation
+8.  Medical Emergencies, First Aid & Fire Evacuation Procedures
+9.  Shift Handover, Station Inventory & Closing Duty Checklist
+10. Internal Staff Escalation Matrix & Emergency Contacts Directory
+
+================================================================================
+SECTION 1: CRITICAL ALLERGEN SAFETY & CROSS-CONTACT PREVENTION
+================================================================================
+1.1. Absolute Priority of Guest Safety:
+     Food allergies are serious and potentially life-threatening medical conditions. 
+     A single lapse in communication or kitchen cross-contact can trigger severe 
+     anaphylactic shock. As a DineFlow waiter, you are the crucial safeguard between 
+     the diner and the kitchen brigade.
+
+1.2. The Top Food Allergens in DineFlow Cuisine:
+     1. TREE NUTS: Cashews (kaju) and almonds (badam) are heavily used in Mughlai gravies 
+        (e.g., Shahi Paneer, Butter Chicken, Malai Kofta, Korma).
+     2. DAIRY & LACTOSE: Pure cow's ghee, butter, fresh cream, paneer, and curd are 
+        present in most North Indian main courses.
+     3. GLUTEN & WHEAT: Maida (refined flour) in Garlic Naan, Bhature, Samosa crust, 
+        and Hakka Noodles. Atta (whole wheat) in Tandoori Roti and Paratha.
+     4. MUSTARD: Cold-pressed mustard oil and mustard seeds are foundational in Fish Tikka, 
+        tandoori marinades, and South Indian tadkas.
+     5. SESAME (TIL): Used in naan toppings, breads, and Asian dressings.
+     6. SOY: Soya sauce and tofu used in Indo-Chinese items (Hakka Noodles, Manchurian).
+
+1.3. Strict Cross-Contact Rules for Waiters:
+     - Never use the same serving spoon for two different curries.
+     - Never carry a nut-free plate stacked alongside or touching a dish containing cashew gravy.
+     - Always use fresh, sanitized tongs and plates when serving guests with declared allergies.
+     - Never assume a dish is allergen-free based on visual appearance.
+
+================================================================================
+SECTION 2: THE "GOLDEN ALLERGEN RULE" & KITCHEN NOTIFICATION SEQUENCE
+================================================================================
+2.1. The Golden Allergen Rule:
+     "WHEN IN THE SLIGHTEST DOUBT, STOP. NEVER GUESS AN INGREDIENT. ALWAYS ASK THE CHEF."
+     It is 100% acceptable to tell a guest: "Your safety is paramount to us. Allow me 
+     90 seconds to personally consult Chef Raghavendra in the kitchen to verify every ingredient."
+
+2.2. The Mandatory 4-Step Allergen Workflow:
+     Step 1: DECLARATION AT TABLESIDE:
+             Note down the exact allergen and the severity on your order pad. Confirm: 
+             "Is this an allergy or a dietary preference?"
+     Step 2: POS SPECIAL MODIFIER:
+             Tag the order slip with the bold red modifier: [ALLERGY: NUTS] or [ALLERGY: DAIRY].
+     Step 3: DIRECT EXPEDITER BRIEFING:
+             Walk directly to the kitchen pass and verbally alert the Sous Chef / Expediter: 
+             "Chef, Table 14 has a severe cashew nut allergy. Please supervise prep with clean pans."
+     Step 4: PURPLE CLOTH PRESENTATION:
+             Dishes prepared under allergen protocols are served with a distinctive purple 
+             service cloth or marker to confirm the kitchen has executed sterile preparation.
+
+================================================================================
+SECTION 3: MANAGING KITCHEN DELAYS & RUSH-HOUR SERVICE BOTTLENECKS
+================================================================================
+3.1. Standard Cooking Times vs. Delay Thresholds:
+     - Starters: Expected in 12–15 minutes. Delay threshold: 20 minutes.
+     - Main Courses: Expected in 18–22 minutes. Delay threshold: 25 minutes.
+     - Breads & Rice: Expected in 8–10 minutes. Delay threshold: 15 minutes.
+
+3.2. Proactive Communication Protocol:
+     Never wait for an unhappy guest to wave their hands and ask "Where is our food?".
+     If a delay exceeds the threshold:
+     1. Approach the table BEFORE the guest asks.
+     2. Acknowledge and apologize sincerely:
+        "Ladies and gentlemen, thank you so much for your patience. Chef Raghavendra is 
+        personally slow-simmering your Dum Biryani to ensure optimal perfection. It will 
+        be at your table in approximately 5 minutes."
+     3. Offer Immediate Complimentary Appeasement:
+        "In the meantime, with our compliments, may I bring you a basket of our crisp 
+        roasted lentil papads with house chutneys, or fresh glasses of chilled mint cooler?"
+
+3.3. Waiter Appeasement Authority:
+     Station Waiters are pre-authorized to offer the following complimentary items without 
+     seeking prior managerial permission:
+     - Complimentary papad basket and spiced onion relish.
+     - Extra round of warm garlic butter naans or tandoori rotis.
+     - Soft beverage / mocktail refill.
+     (Note: Free desserts, alcoholic drinks, or billing discounts require Floor Captain approval).
+
+================================================================================
+SECTION 4: GUEST COMPLAINT RESOLUTION: THE L.A.S.T. FRAMEWORK
+================================================================================
+Whenever a guest expresses dissatisfaction with food quality, service pace, temperature, 
+or seating, apply the proven four-step L.A.S.T. Framework:
+
+4.1. Step 1: L — LISTEN ACTIVELY:
+     - Give the guest your undivided attention. Maintain sympathetic eye contact.
+     - Never interrupt, argue, make excuses, or blame fellow colleagues or the kitchen.
+     - Nod gently to show understanding. Take notes on your pad if the issue involves complex details.
+
+4.2. Step 2: A — APOLOGIZE SINCERELY:
+     - Offer a heartfelt apology on behalf of DineFlow:
+     - Script: "I am truly sorry that the seasoning of this curry did not meet your expectations, 
+       sir. That is certainly not the standard of culinary excellence we strive for."
+
+4.3. Step 3: S — SOLVE THE PROBLEM IMMEDIATELY:
+     - Take prompt, decisive action:
+     - If the dish is too spicy / undercooked / cold:
+       "Allow me to take this back to the kitchen immediately. I will have Chef prepare a 
+       fresh, milder portion for you on high priority, which will be here in 6 minutes."
+     - If an incorrect dish was brought:
+       "My sincere apologies for the mix-up. Please feel free to enjoy this dish while I 
+       have your correct order rushed from the kitchen right away."
+
+4.4. Step 4: T — THANK THE GUEST:
+     - Reframe the complaint as a valuable gift:
+     - Script: "Thank you so much for bringing this to my attention right away, ma'am. It allows 
+       us to make it right for you and ensures we maintain our standards."
+     - Notify your Floor Captain (Alex Rivera or Station Captain) immediately so they can 
+       personally visit the table and reaffirm goodwill.
+
+================================================================================
+SECTION 5: FOOD & BEVERAGE SPILLS, ACCIDENTAL STAINS & BREAKAGE
+================================================================================
+5.1. Hot Beverage or Gravy Spill on a Guest:
+     1. REMAIN CALM: Panic worsens the situation.
+     2. IMMEDIATE COMFORT: Offer clean, cold damp cloth napkins immediately. Do not rub 
+        harshly; blot gently.
+     3. HEALTH CHECK: Enquire if any hot liquid contacted skin: "Are you burned, sir? 
+        May I bring our burn relief gel or medical ice pack immediately?"
+     4. MANAGERIAL INVOLVEMENT: Floor Captain must approach immediately. DineFlow covers 
+        100% of dry-cleaning costs. Provide the guest with our Dry Cleaning Reimbursement Voucher.
+
+5.2. Beverage Spill on the Table:
+     1. Protect the guest's lap by placing a clean folded cloth over the edge.
+     2. Quickly absorb the liquid with clean bar towels.
+     3. Replace soiled linen using the "Roll-and-Replace" technique: roll back the wet 
+        cloth and roll forward a fresh clean overlay without requiring guests to stand up.
+     4. Replace all wet napkins and drinks immediately free of charge.
+
+5.3. Broken Glassware or Crockery on Floor:
+     1. Cordon off the area immediately: Stand over the shards and alert passing guests: 
+        "Caution, please watch your step, ladies and gentlemen."
+     2. Never pick up broken glass with bare hands.
+     3. Summons busser with broom, dustpan, and damp floor mop.
+     4. Double-sweep a 2-meter radius to catch microscopic glass splinters before reopening path.
+
+================================================================================
+SECTION 6: VIP PATRON PROTOCOLS & PRIVATE DINING ROOM (PDR) ETIQUETTE
+================================================================================
+6.1. Definition of VIP Guests:
+     - Diplomatic officials, ambassadors, and high-ranking civil dignitaries.
+     - Prominent public figures, corporate executives, and culinary journalists/critics.
+     - Longstanding loyalty patrons who have visited DineFlow 20+ times.
+
+6.2. VIP Service Protocols:
+     1. Discretion & Privacy: Never request selfies, autographs, or personal photographs. 
+        Never discuss VIP presence with other diners or on personal social media.
+     2. Discreet Seating: Escort VIPs through the quieter garden corridor directly to 
+        the Royal Awadh Suite or secluded booth tables.
+     3. Kitchen Prioritization: Orders from VIP tables carry a gold expediter ticket, 
+        ensuring Chef Raghavendra personally garnishes and inspects every platter.
+     4. Seamless Billing: Confirm billing preferences in advance (e.g., corporate invoicing, 
+        pre-authorized card on file) so no bill folder is placed on the table in front of clients.
+
+================================================================================
+SECTION 7: RESPONSIBLE ALCOHOL SERVICE, INTOXICATION & DE-ESCALATION
+================================================================================
+7.1. Age Verification (Strict 25-Year Rule):
+     - Every patron who appears under thirty (30) years of age must be asked for official 
+       government-issued photo identification (Passport, Driving License, Voter Card).
+     - Student IDs and photos on mobile phones are NOT legally acceptable.
+
+7.2. Identifying Intoxication Signs:
+     - Slurred speech, loud aggressive volume, erratic body balance.
+     - Spilling drinks or repeatedly dropping cutlery.
+     - Belligerence toward waitstaff or neighboring diners.
+
+7.3. Refusal of Service Protocol (The Polite Decline):
+     - Step 1: Discontinue serving alcoholic beverages immediately.
+     - Step 2: Do not embarrass the guest in front of their party. Speak quietly to the host:
+       "Sir, in accordance with our licensing policies and for the safety and comfort of 
+       your party, we are unable to serve further alcoholic beverages this evening. May I 
+       bring you some fresh lime soda, sparkling ginger tea, or hot coffee?"
+     - Step 3: Alert Floor Captain Alex Rivera immediately.
+     - Step 4: If the guest insists on driving, assist with summoning a verified taxi cab or valet.
+
+================================================================================
+SECTION 8: MEDICAL EMERGENCIES, FIRST AID & FIRE EVACUATION
+================================================================================
+8.1. Choking Emergency (The Heimlich Maneuver):
+     - If a diner suddenly clutches their throat and cannot speak or cough:
+     1. Shout for the Lead Captain: "Code Red, Station 3!".
+     2. Stand behind the victim, wrap your arms around their waist.
+     3. Make a fist with one hand, place thumb side just above the navel.
+     4. Grasp fist with other hand, perform quick, upward thrusts until obstruction dislodges.
+     (All DineFlow senior waiters undergo certified annual Red Cross first-aid training).
+
+8.2. Medical First Aid Kit Location:
+     The central First Aid and automated external defibrillator (AED) station is located 
+     behind the main hostess reception desk, fully stocked with sterile dressings, burn gel, 
+     antihistamines, and digital blood pressure monitors.
+
+8.3. Fire Evacuation Protocol:
+     In the event of an automated fire alarm:
+     1. Stop all cooking and service immediately.
+     2. Guide guests calmly toward Emergency Exit Gates 1 (North Courtyard) and 2 (Garden Terrace):
+        "Ladies and gentlemen, please remain calm and follow me toward the outdoor assembly area."
+     3. Never use elevators. Assist elderly guests, pregnant mothers, and wheelchair diners.
+     4. Waiters must verify all restrooms and private dining suites are empty before exiting.
+
+================================================================================
+SECTION 9: SHIFT HANDOVER, STATION INVENTORY & CLOSING CHECKLIST
+================================================================================
+9.1. Mid-Day Shift Handover (04:00 PM to 04:30 PM):
+     Outgoing Lunch Waiters must brief Incoming Dinner Waiters:
+     - Open, ongoing tables and pending bills.
+     - Guests who requested special dessert or beverage holdovers.
+     - Depleted kitchen stock and current status of prep stations.
+     - Cash drawer handover signed by both shift captains.
+
+9.2. Night Closing Duty Checklist (11:30 PM to 12:15 AM):
+     [ ] All open table checks closed and settled on the POS terminal.
+     [ ] All handheld ordering tablets cleaned, sanitized, and docked in charging cradles.
+     [ ] Service stations cleared of dirty linen; soiled linen bagged for laundry pickup.
+     [ ] Cutlery, condiment cruets, and menus wiped down and stored in locked cabinets.
+     [ ] Coffee and espresso machines backwashed, milk wands purged, and water reservoirs drained.
+     [ ] Bar counter wiped, ice wells burnt with hot water, and fruit garnishes discarded.
+     [ ] Turn off station mood lighting and verify all side emergency doors are bolted securely.
+     [ ] Final sign-off with Lead Captain Alex Rivera before clocking out.
+
+================================================================================
+SECTION 10: INTERNAL STAFF ESCALATION MATRIX & EMERGENCY DIRECTORY
+================================================================================
+For all operational inquiries, floor issues, and emergencies, adhere to this sequence:
+
+10.1. Immediate Operational Hierarchy:
+      Level 1: Station Senior Waiter (Table issues, order repeats, missing cutlery).
+      Level 2: Lead Floor Captain — Alex Rivera (Complaints, voids, service charge removals, delays).
+      Level 3: Executive Chef — Chef Raghavendra Sharma (Severe allergen queries, recipe disputes).
+      Level 4: General Manager — Meera Kapoor (Severe incidents, VIP protocol, police/legal queries).
+
+10.2. Internal Quick-Dial Hotline Directory:
+      - Hostess & Table Booking Desk:         Ext. 101
+      - Kitchen Expediter Pass (Hot Line):     Ext. 104
+      - Bar & Beverage Station:               Ext. 108
+      - General Manager Office:                Ext. 110
+      - Security & CCTV Surveillance Room:    Ext. 115
+      - First Aid & Emergency Medical Desk:   Ext. 119
+      - Municipal Emergency Ambulance:        108
+      - Local Fire Station:                   101
+      - Police Emergency:                     112
+
+--------------------------------------------------------------------------------
+REMEMBER: Excellence is not an isolated act, but an everyday habit. Serve with 
+pride, warmth, and attention to detail. Welcome to the DineFlow family!
+================================================================================

@@ -1,0 +1,305 @@
+================================================================================
+                    DINEFLOW GOURMET RESTAURANT & BISTRO
+            WAITER OPERATIONAL RULEBOOK & SERVICE EXCELLENCE MANUAL
+================================================================================
+Document Reference: DF-WTR-SOP-2026-V1
+Classification: Internal Staff Rulebook — Front of House (FOH)
+Target Audience: Head Captains, Station Waiters, Table Runners, and Bussers
+Effective Date: November 1, 2026
+
+--------------------------------------------------------------------------------
+TABLE OF CONTENTS
+--------------------------------------------------------------------------------
+1.  The DineFlow Service Philosophy & Code of Conduct
+2.  Grooming, Uniform & Hygiene Standards
+3.  Pre-Shift Briefing & Station Setup (Mise-en-Place)
+4.  Guest Arrival, 60-Second Greeting & Table Seating
+5.  Water Service & Beverage Protocol
+6.  Order Taking, Upselling & Menu Knowledge Mastery
+7.  Kitchen Display Coordination & Course Firing Rules
+8.  Tray Carrying, Food Delivery & Presentation Standards
+9.  Table Maintenance, Clearing & Crumbing Protocol
+10. The Dessert Sequence & Digestif Presentation
+11. Bill Presentation, Payment Handling & Split Billing
+12. Guest Departure, Fond Farewell & Table Turnaround
+
+================================================================================
+SECTION 1: THE DINEFLOW SERVICE PHILOSOPHY & CODE OF CONDUCT
+================================================================================
+1.1. Core Service Motto:
+     "Atithi Devo Bhava" (The Guest is Divine) blended with polished contemporary 
+     gastronomic precision. Every staff member represents the culinary heritage 
+     of DineFlow. We do not merely serve food; we choreograph an unforgettable 
+     dining experience.
+
+1.2. The Five Pillars of Waiter Conduct:
+     1. ATTENTIVENESS WITHOUT INTRUSION: Watch your tables constantly from your 
+        service station; never hover over guests while they converse.
+     2. EMOTIONAL INTELLIGENCE: Gauge guest mood instantly—business diners require 
+        brisk efficiency; romantic couples require discretion; celebratory families 
+        require warmth and enthusiasm.
+     3. UNWAVERING COURTESY: Always use polite, respectful language. Say "Certainly", 
+        "With pleasure", "My absolute privilege", "Allow me to assist you". Never say 
+        "Yeah", "No problem", or "Hold on".
+     4. POSITIVE POSTURE: Stand upright with hands clasped gently in front or behind. 
+        Never lean against sideboards, cross arms, slouch, or put hands in pockets.
+     5. ABSOLUTE HONESTY: Never guess dish ingredients or preparation status. If unsure, 
+        confidently inform the guest: "Allow me a moment to verify with Chef Raghavendra."
+
+1.3. Service Team Hierarchy & Roles:
+     - Lead Floor Captain (Alex Rivera): Floor oversight, VIP handling, table allocations.
+     - Senior Station Captains (Maya Patel, Leo Santos, Elena Chen, David Kim): Station 
+       supervision, order approvals, wine/beverage recommendations.
+     - Station Waiters: Primary point of contact for table service from greeting to farewell.
+     - Food Runners: Transporting hot dishes safely from the kitchen pass to the table.
+     - Bussers: Table clearing, crumb removal, re-setting cutlery and glassware.
+
+================================================================================
+SECTION 2: GROOMING, UNIFORM & HYGIENE STANDARDS
+================================================================================
+2.1. Grooming Checklist:
+     - Hair: Neatly combed, styled off the face. Long hair must be tied in a discreet 
+       hairnet or clean bun behind the collar.
+     - Facial Hair: Men must be clean-shaven or have neatly trimmed, well-groomed beards 
+       not exceeding 1 cm in length.
+     - Nails: Clean, short, and manicured. No colored nail polish or artificial extensions.
+     - Jewelry: Only a simple wedding band and wristwatch are permitted. No bracelets, 
+       dangling earrings, or visible necklaces.
+     - Fragrance: Clean personal hygiene. Heavy perfumes, colognes, or aftershaves are 
+       strictly forbidden as they interfere with the aromas of fine cuisine.
+
+2.2. Uniform Checklist:
+     - Crisp, wrinkle-free charcoal grey DineFlow waistcoat and matching trousers.
+     - Tailored white formal button-down shirt with mandarin collar, freshly ironed.
+     - Polished black formal leather shoes with black formal socks. Non-slip soles required.
+     - Official DineFlow magnetic metal name badge worn securely over the left chest.
+     - Black apron (clean, ironed, tied securely at the waist).
+
+2.3. Mandatory Pocket Kit (Every Waiter Must Carry):
+     1. Two working black DineFlow ballpoint pens.
+     2. Waiter's order notepad (numbered order slips).
+     3. Professional stainless-steel waiter's corkscrew / bottle opener.
+     4. Clean white service cloth (torchon) folded neatly over the left forearm.
+     5. Pocket sanitizer bottle (alcohol-based, fragrance-free).
+     6. Handheld DineFlow digital ordering POS tablet with at least 50% battery charge.
+
+================================================================================
+SECTION 3: PRE-SHIFT BRIEFING & STATION SETUP (MISE-EN-PLACE)
+================================================================================
+3.1. Pre-Shift Briefing (30 Minutes Before Service):
+     - Lunch Briefing:  11:30 AM sharp.
+     - Dinner Briefing: 06:30 PM sharp.
+     Every waiter must attend. The Head Chef will review:
+     - Out of stock (86'd) menu items and low-inventory ingredients.
+     - Today's Chef Specials, seasonal tasting courses, and catch of the day.
+     - VIP bookings, private dining room (PDR) celebrations, and known guest anniversaries.
+     - Any flagged guest allergy alerts for reserved tables.
+
+3.2. Station Setup Standards (Mise-en-Place):
+     Each service station sideboard must be fully stocked with:
+     - 40 polished dinner forks, 40 dinner knives, 30 dessert spoons, 20 soup spoons.
+     - 25 freshly ironed linen napkins folded in the signature "DineFlow Royal Lotus" style.
+     - 15 polished water goblets and 15 mocktail tumblers (inspected against light for smudges).
+     - Clean cruet sets (sea salt and cracked black pepper mills, wiped clean).
+     - 10 sanitized leather bill presentation folders with fresh DineFlow mints.
+     - Sanitized high chairs wiped down with food-safe disinfectant.
+
+================================================================================
+SECTION 4: GUEST ARRIVAL, 60-SECOND GREETING & TABLE SEATING
+================================================================================
+4.1. The 60-Second Rule:
+     When the host escorts guests to a table within your assigned station, you must 
+     approach the table within exactly sixty (60) seconds of guests seating themselves.
+
+4.2. Greeting Dialogue & Body Language:
+     - Stand approximately 1 meter from the table, maintain warm eye contact, smile, 
+       and offer a gentle bow of the head:
+     - Script: "Good afternoon / Good evening, ladies and gentlemen. Welcome to DineFlow. 
+       My name is [Your Name], and it is my absolute pleasure to look after you today."
+     - Unfold the linen napkin and gently place it across each guest's lap, beginning 
+       with the eldest lady, moving clockwise around the table.
+
+4.3. Menu Presentation:
+     - Present open leather-bound food and beverage menus from the right side of each guest.
+     - Mention the digital option: "If you prefer, you can also explore our interactive 
+       digital menu, dish pairings, and spice guides by scanning the brass QR code on your table."
+     - Allow guests 3 to 4 minutes of uninterrupted privacy to browse the menu.
+
+================================================================================
+SECTION 5: WATER SERVICE & BEVERAGE PROTOCOL
+================================================================================
+5.1. The Water Offering:
+     Never ask generic questions like "Normal water or mineral?". Always offer:
+     - Script: "May I offer you our mineralized chilled water, room-temperature spring 
+       water, or our signature warm herbal infusion with mint and lemon?"
+     - Pour water from the guest's right side, filling the goblet to exactly two-thirds 
+       (2/3) full without allowing the bottle neck to clink against the glass rim.
+
+5.2. Pre-Meal Beverage Recommendations:
+     Before taking food orders, suggest an aperitif or signature house mocktail:
+     - Suggestion Script: "While you browse the menu, may I bring you our freshly 
+       extracted Mango Cardamom Lassi, or perhaps our chilled Hibiscus & Vetiver Cooler 
+       to refresh your palate?"
+     - Beverages must be punched into the POS immediately and served within 4 minutes.
+
+================================================================================
+SECTION 6: ORDER TAKING, UPSELLING & MENU KNOWLEDGE MASTERY
+================================================================================
+6.1. Order Taking Sequence:
+     1. Enquire about dietary requirements: "Before we begin, does anyone at the table 
+        have any food allergies, dietary restrictions, or Jain preferences?"
+     2. Starters and Appetizers.
+     3. Main Course curries, gravies, and tandoori roasts.
+     4. Breads and Rice/Biryanis (crucial: take bread orders with mains).
+     5. Spice level preferences for curries (Mild, Medium, Spicy, Extra Spicy).
+
+6.2. Portion Sizing Guidance:
+     Always clarify whether the guest desires "Half" or "Full" portions:
+     - Script: "Our Paneer Tikka is available in a Half portion of 3 pieces—ideal for 
+       one—or a Full portion of 6 pieces for sharing. For a party of four, I would 
+       recommend the Full portion."
+
+6.3. Artistic Upselling Techniques:
+     Never push aggressively. Suggest complementary accompaniments that elevate the dish:
+     - Pairing Breads: "The rich, smoky gravy of our 24-Hour Dal Makhani pairs exquisitely 
+       with our Truffle Garlic Naan or flaky Laccha Paratha."
+     - Cooling Accompaniments: "For our fiery Mutton Rogan Josh, may I include our chilled 
+       Cucumber-Mint Raita to balance the warmth of the Kashmiri spices?"
+     - Starter Assortment: "If you are torn between the Paneer Tikka and Samosa Platter, 
+       allow me to suggest our Grand Tandoori Vegetarian Medley."
+
+6.4. The Order Repeat-Back Rule (MANDATORY):
+     Before leaving the table, you MUST repeat the entire order back to the host:
+     - Script: "Allow me to confirm your selections: To begin, one Full Butter Chicken, 
+       one Half Paneer Tikka with medium spice, accompanied by two Garlic Naans and one 
+       Dum Biryani. No nuts, extra coriander. Is that perfectly accurate, sir/madam?"
+     This step eliminates 99% of kitchen order errors.
+
+================================================================================
+SECTION 7: KITCHEN DISPLAY COORDINATION & COURSE FIRING RULES
+================================================================================
+7.1. POS Entry Rules:
+     - Enter orders into the POS tablet immediately at tableside or at the sideboard station.
+     - Never bunch orders from three tables together before entering them.
+     - Use explicit standard kitchen modifiers: [JAIN], [NO-ONION-NO-GARLIC], [LESS-SPICY], 
+       [EXTRA-CRISPY], [NO-DAIRY], [NUT-ALLERGY].
+
+7.2. Firing Courses:
+     - Stage 1: Starters are automatically set to [FIRE NOW].
+     - Stage 2: Main courses are set to [HOLD MAINS] by default.
+     - Firing Mains: When guests are approximately 70% finished with their starters 
+       (or upon clearing the second starter plate), press [FIRE MAINS] on the KDS tablet.
+     - This gives the kitchen the 15-minute window required to prepare curries and bake 
+       fresh breads synchronously.
+
+================================================================================
+SECTION 8: TRAY CARRYING, FOOD DELIVERY & PRESENTATION STANDARDS
+================================================================================
+8.1. Carrying Protocols:
+     - Hot dishes must ALWAYS be carried on an oval non-slip service tray with a clean liner.
+     - Never carry dishes stacked directly atop bowls or plates.
+     - Fingers must NEVER touch the rim or interior of any serving bowl, plate, or glass. 
+       Hold plates firmly by the base with thumbs on the outer edge.
+
+8.2. Food Arrival at the Table:
+     - Announce every dish with pride as you place it down from the guest's right:
+       "Your 24-Hour Charcoal Dal Makhani, freshly garnished with organic cream and butter."
+     - Hot Vessel Warning: If serving a cast-iron skillet, copper handi, or tandoori sizzler, 
+       give clear verbal warning: "Caution, ladies and gentlemen, this handi is very hot."
+     - Bread Synchronization Rule: NEVER serve main course curries without the accompanying 
+       hot naans or rotis. Both must arrive simultaneously. If bread is delayed in the tandoor, 
+       notify the expediter immediately.
+
+8.3. Serving Implements:
+     - Ensure every shared curry bowl, rice dish, and starter platter has dedicated serving 
+       spoons and tongs facing toward the center of the table.
+
+================================================================================
+SECTION 9: TABLE MAINTENANCE, CLEARING & CRUMBING PROTOCOL
+================================================================================
+9.1. The 3-Minute / Two-Bite Check:
+     Within 3 minutes of guests receiving their main course (or after approximately two 
+     bites), quietly approach the host:
+     - Script: "Pardon the brief intrusion, sir/madam—is the seasoning and spice level 
+       of the Butter Chicken to your liking? May I bring you additional hot breads?"
+
+9.2. Proactive Beverage & Water Top-Ups:
+     - Keep a vigilant eye on water goblets. When a glass reaches one-third (1/3) full, 
+       approach quietly from the right and refill without being summoned.
+     - If empty cocktail or mocktail glasses sit on the table, enquire gently: 
+       "May I refresh your drink, or would you care for another glass of iced tea?"
+
+9.3. Clearing Used Plates:
+     - Do not rush to clear plates the second one person finishes while others are still eating.
+     - Wait until all diners have placed their cutlery in the finished position 
+       (fork and knife parallel at the 4:20 clock position).
+     - Ask permission: "May I clear these plates for you, ladies and gentlemen?"
+     - Clear from the right side. Never scrape plates or pile food scraps at the dining table; 
+       quietly transfer plates to your clearing tray positioned behind the guests' view.
+
+9.4. Crumbing the Table:
+     Before dessert menus are presented, use the brass table crumber or folded service cloth 
+     to sweep all bread crumbs, seeds, and debris from the tablecloth onto a clean bread plate.
+
+================================================================================
+SECTION 10: THE DESSERT SEQUENCE & DIGESTIF PRESENTATION
+================================================================================
+10.1. Presenting Dessert Options:
+      Once the table is completely crumbed and cleared of main course cutlery:
+      - Present the chilled dessert card: "To conclude your meal on a sweet note, may I 
+        recommend Chef Raghavendra’s warm Rose Water Gulab Jamun or our classic Matka Kulfi?"
+      - Offer coffee and tea: "We also have freshly steeped Masala Chai in traditional clay 
+        sakoras, and single-origin South Indian filter coffee."
+
+10.2. Dessert Delivery:
+      Ensure clean dessert spoons and forks are laid before the desserts arrive. Desserts 
+      must be delivered within 5 to 7 minutes of ordering.
+
+================================================================================
+SECTION 11: BILL PRESENTATION, PAYMENT HANDLING & SPLIT BILLING
+================================================================================
+11.1. Bill Preparation Checklist:
+      Before printing and presenting the guest check, review it thoroughly:
+      - Is the table number correct?
+      - Are all delivered dishes accurately itemized?
+      - Were any cancelled or replaced dishes correctly voided?
+      - Has the discretionary 7.5% service charge been clearly shown?
+
+11.2. Presentation:
+      - Place the printed bill inside a pristine DineFlow leather presentation folder.
+      - Present the folder gently to the host's right side, placing it flat on the table:
+        "At your convenience, sir/madam. There is no rush whatsoever."
+      - Include our complimentary assortment of candied fennel seeds (saunf) and rock sugar.
+
+11.3. Service Charge Inquiries:
+      If a guest queries or objects to the discretionary service charge:
+      - Script: "Certainly, sir/madam. The service charge is entirely optional and goes 
+        directly to our floor and kitchen team. I will gladly remove it from your bill right away."
+      - Immediately return to the POS, void the service charge, reprint the revised check, 
+        and present it with a genuine, welcoming smile. Never show disappointment or hesitation.
+
+11.4. Handling Split Payments:
+      - If guests request to split the bill, politely accommodate up to four separate card 
+        or UPI transactions:
+        "Certainly. Would you like the bill divided equally, or by specific items?"
+      - Bring the wireless handheld POS terminal to tableside so guests' cards remain in 
+        their sight at all times.
+
+================================================================================
+SECTION 12: GUEST DEPARTURE, FOND FAREWELL & TABLE TURNAROUND
+================================================================================
+12.1. The Farewell Ritual:
+      When guests rise from the table:
+      - Assist with pulling out chairs and retrieving coats, jackets, or umbrellas.
+      - Check under and around the table for forgotten items (phones, keys, glasses, purses).
+      - Walk guests warmly toward the entrance:
+        "Thank you so much for dining with us at DineFlow this evening. We truly hope you 
+        enjoyed the meal. We look forward to welcoming you back very soon. Have a wonderful night!"
+
+12.2. Rapid Table Reset (Within 4 Minutes):
+      - Remove all used linen, napkins, and glassware to the dishwashing scullery.
+      - Sanitize the entire tabletop with certified food-safe surface disinfectant.
+      - Lay fresh, crisp white tablecloth and place lotus-folded napkins.
+      - Set polished cutlery and sparkling glassware in perfect alignment.
+      - Mark table as "AVAILABLE / READY" on your POS station tablet.
+================================================================================

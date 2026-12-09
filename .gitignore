@@ -1,0 +1,22 @@
+# Environment & secrets (keep .env.example)
+.env
+.env.local
+!.env.example
+
+# Virtual environment
+.venv/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+
+# Local SQLite database & Chroma vector store
+dineflow.db
+dineflow.db-journal
+chroma_db/
+*.sqlite3
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

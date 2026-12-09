@@ -1,0 +1,366 @@
+================================================================================
+                    DINEFLOW GOURMET RESTAURANT & BISTRO
+                    TERMS, CONDITIONS & DINING POLICIES
+================================================================================
+Document Reference: DF-POL-2026-V4
+Effective Date: November 1, 2026
+Applicability: Dine-in, Takeaway, Table Reservations, and AI-Powered Ordering Systems
+
+--------------------------------------------------------------------------------
+TABLE OF CONTENTS
+--------------------------------------------------------------------------------
+1.  Introduction, Acceptance of Terms & AI Assistant Disclosure
+2.  Table Reservation, Seating & Allocation Policies
+3.  Dining Timings, Grace Periods & Duration Guidelines
+4.  Food Ordering, Customization & Kitchen Operations
+5.  Allergies, Dietary Precautions & Health Disclaimers
+6.  Pricing, Taxes, Service Charges & Payment Methods
+7.  Order Cancellation, Table Cancellation & Refund Policies
+8.  Takeaway, Doggy Bags & Packaging Standards
+9.  Guest Conduct, Dress Code & Property Regulations
+10. Alcohol Service, Corkage & Outside Food Regulations
+11. Private Events, Large Group Bookings & Banquet Terms
+12. Digital Privacy, Audio/Text Log Retention & CCTV Surveillance
+13. Gift Vouchers, Loyalty Rewards & Promotional Campaigns
+14. Force Majeure, Limitation of Liability & Dispute Jurisdiction
+
+================================================================================
+SECTION 1: INTRODUCTION, ACCEPTANCE OF TERMS & AI ASSISTANT DISCLOSURE
+================================================================================
+1.1. Welcome to DineFlow Gourmet Restaurant & Bistro ("DineFlow", "the Restaurant", 
+     "we", "our", or "us"). By making a table reservation, placing an order in person, 
+     via telephone, online web portal, or through the automated DineFlow AI Dining 
+     Assistant ("AI Assistant"), you ("the Guest", "Customer", or "User") agree to 
+     be bound by these comprehensive Terms, Conditions & Dining Policies.
+
+1.2. Role of DineFlow AI Assistant:
+     DineFlow utilizes an interactive AI-powered agent orchestrator designed to assist 
+     guests with conversational table bookings, menu discovery, culinary inquiries, 
+     cart creation, and automated bill calculations. 
+     (a) While the AI Assistant provides real-time information regarding dish 
+         availability, pricing, and estimated preparation times, final order 
+         confirmation and booking slot allocations are formally confirmed upon 
+         generation of a unique Booking ID or Order ID from our core database.
+     (b) The AI Assistant is programmed to follow strict culinary guardrails; it cannot 
+         waive restaurant charges, approve unauthorized outside food, or bypass 
+         mandatory allergen declarations.
+
+1.3. Modification of Terms:
+     DineFlow reserves the right to amend, update, or revise these terms at any time 
+     without prior notice. Any changes will become effective immediately upon being 
+     updated in our digital systems and published in the restaurant premises.
+
+================================================================================
+SECTION 2: TABLE RESERVATION, SEATING & ALLOCATION POLICIES
+================================================================================
+2.1. Advance Booking Windows:
+     (a) Standard reservations may be booked up to 30 calendar days in advance via 
+         the DineFlow web portal, mobile application, or the DineFlow AI Assistant.
+     (b) Same-day reservations are accepted subject to real-time table availability.
+     (c) Bookings for parties of up to 6 persons require standard contact details 
+         (full name, verified telephone number, and session identifier).
+
+2.2. Large Groups and Parties (7 or More Guests):
+     (a) Parties of 7 to 20 guests are classified as Large Group Dining and must be 
+         confirmed with a nominal table reservation deposit of ₹500 per guest.
+     (b) The deposit is fully credited against the final dining bill on the date of 
+         the visit.
+     (c) For groups exceeding 20 guests, reservations must be routed through our 
+         dedicated Banquet & Corporate Events Desk at least 72 hours in advance.
+
+2.3. Seating and Table Allocation:
+     (a) Tables are assigned based on party size, floor acoustics, and operational 
+         traffic flow. Specific table requests (such as window seats, private booths, 
+         or outdoor garden terrace tables) are treated as non-binding preferences 
+         and fulfilled on a best-effort basis.
+     (b) DineFlow reserves the absolute right to reassign tables to ensure maximum 
+         guest comfort and efficient dining room service.
+
+================================================================================
+SECTION 3: DINING TIMINGS, GRACE PERIODS & DURATION GUIDELINES
+================================================================================
+3.1. Operating Hours & Service Sittings:
+     - Lunch Service:  12:00 PM to 03:45 PM (Kitchen closes for lunch orders at 03:15 PM)
+     - High Tea / Casual Bites: 04:30 PM to 06:30 PM (Selected starters & beverages only)
+     - Dinner Service: 07:00 PM to 11:30 PM (Kitchen closes for dinner orders at 10:45 PM)
+     - Midnight Bar & Desserts: Open until 12:00 Midnight on Fridays and Saturdays.
+
+3.2. 15-Minute Grace Period:
+     (a) Due to high dining demand, reserved tables will be held for exactly fifteen 
+         (15) minutes past the scheduled booking time.
+     (b) If your party does not arrive or notify the restaurant within this 15-minute 
+         grace window, the reservation status is automatically converted to "NO_SHOW" 
+         and the table will be released to waiting walk-in patrons.
+     (c) If you anticipate a delay, please notify us immediately through the chat 
+         concierge or hotline. We will endeavor to hold your table or offer the 
+         next available seating slot upon your arrival.
+
+3.3. Seating Duration Guidelines:
+     To ensure fair access for all reserved guests, table occupancy durations are:
+     - Tables of 1 to 4 Guests:   90 Minutes from the confirmed reservation time.
+     - Tables of 5 to 8 Guests:   120 Minutes (2 Hours).
+     - Tables of 9 or More Guests: 150 Minutes (2.5 Hours).
+     Our hosts will politely notify you 15 minutes before the conclusion of your slot 
+     if another booking is waiting for your table.
+
+================================================================================
+SECTION 4: FOOD ORDERING, CUSTOMIZATION & KITCHEN OPERATIONS
+================================================================================
+4.1. Order Placement & State Transitions:
+     Orders submitted via DineFlow AI or table waitstaff transition through explicit 
+     lifecycle stages:
+     1. PENDING: Cart compiled, awaiting customer confirmation.
+     2. ORDERED: Order confirmed by guest, sent to the Kitchen Display System (KDS).
+     3. ORDER_ACCEPTED: Executive Chef or Head Waiter has accepted and begun active cooking.
+     4. COMPLETED / SERVED: Food delivered to table.
+     5. OUT_OF_STOCK: An ingredient has depleted; customer is immediately notified for substitution.
+     6. ORDER_CANCELLED: Order voided before kitchen preparation starts.
+
+4.2. Cooking Times:
+     (a) Starters, Tandoor skewers, and chaats: Approximately 10 to 18 minutes.
+     (b) Main Course gravies, slow-cooked curries, and breads: 15 to 25 minutes.
+     (c) Dum Biryanis and specialty roasts: 25 to 35 minutes.
+     (d) Desserts and chilled beverages: 5 to 10 minutes.
+     During peak dining hours (Friday & Saturday evenings), preparation times may 
+     extend by an additional 10 to 15 minutes. Our team prioritizes culinary precision 
+     over rushed cooking.
+
+4.3. Portion Sizing (Half vs. Full):
+     - Half Portion: Designed for individual diners or light sampling (e.g., 2-3 pieces 
+       of paneer tikka, 350ml gravy, or single-serve biryani).
+     - Full Portion: Designed for generous family sharing (e.g., 5-6 pieces of kabab, 
+       700ml gravy, or 2-3 guest biryani platter).
+
+4.4. Spice Level Customization:
+     Guests may request customized spice levels:
+     - Mild: Gentle aromatics with cream, butter, and mild Kashmiri chilies.
+     - Medium (House Standard): Balanced warmth with traditional Indian spices.
+     - Spicy: Pronounced heat featuring fresh green chilies and black pepper.
+     - Extra Spicy (Desi Teekha): Intense heat with crushed Guntur chilies.
+     Note: Certain heritage slow-simmered gravies (like Dal Makhani and Shahi Paneer) 
+     have fixed foundational recipes and cannot be made fiery without compromising 
+     flavor profiles.
+
+================================================================================
+SECTION 5: ALLERGIES, DIETARY PRECAUTIONS & HEALTH DISCLAIMERS
+================================================================================
+5.1. Declaration of Allergens:
+     Guests must explicitly communicate any severe dietary restrictions, food 
+     allergies, or medical intolerance to the waitstaff or select the relevant 
+     tags in the DineFlow ordering application prior to placing an order.
+
+5.2. Common Allergen Notice:
+     Our kitchen handles a wide variety of ingredients including, but not limited to:
+     - Tree nuts (cashews, almonds, pistachios, walnuts)
+     - Dairy products (pure cow's milk, paneer, clarified butter/ghee, cream, curd)
+     - Gluten & wheat flour (maida, atta used in tandoori rotis, naans, samosa crusts)
+     - Mustard seeds and cold-pressed mustard oil
+     - Sesame seeds (til) and soy products
+     
+5.3. Cross-Contamination Disclaimer:
+     While our culinary team maintains rigorous hygiene standards, clean cutting 
+     boards, and dedicated utensils for vegetarian and non-vegetarian prep, all food 
+     is prepared within a shared commercial kitchen environment. Therefore, we 
+     CANNOT guarantee 100% absence of airborne allergen traces or cross-contact. 
+     Patrons with life-threatening allergies dine at their own discretion.
+
+5.4. Jain & Vegan Offerings:
+     (a) We offer a curated selection of Jain-compliant dishes prepared without onion, 
+         garlic, ginger, potatoes, or underground root vegetables upon advance request.
+     (b) Vegan preparations substitute dairy butter/cream with coconut milk, almond 
+         paste, or plant oils. Please verify with the Captain before ordering.
+
+================================================================================
+SECTION 6: PRICING, TAXES, SERVICE CHARGES & PAYMENT METHODS
+================================================================================
+6.1. Menu Pricing:
+     All prices listed in our menus and digital system are quoted in Indian Rupees (INR - ₹). 
+     Prices are subject to revision without prior notice during seasonal festive 
+     periods or market commodity fluctuations.
+
+6.2. Statutory Taxes & Levies:
+     (a) Goods and Services Tax (GST) is levied at the mandatory statutory rate of 5.0% 
+         on all food and non-alcoholic beverage items.
+     (b) Any alcoholic beverages served in licensed dining zones are subject to 
+         applicable State VAT / Excise levies as prescribed by law.
+
+6.3. Discretionary Service Charge:
+     (a) In recognition of our floor team, kitchen brigade, and support staff, a 
+         discretionary Service Charge of 7.5% is added to the subtotal.
+     (b) This service charge is entirely optional. Any guest who wishes to adjust 
+         or remove the service charge may simply request the cashier or Captain 
+         to do so without providing any justification.
+
+6.4. Payment Methods:
+     We accept:
+     - Cash (Indian Rupees; notes in accordance with RBI guidelines).
+     - Credit & Debit Cards (Visa, MasterCard, RuPay, American Express, Diners Club).
+     - Unified Payments Interface (UPI via Google Pay, PhonePe, Paytm, BHIM).
+     - DineFlow Digital Gift Cards & Authorized Corporate Vouchers.
+     - Contactless NFC card tapping and mobile wallet payments.
+
+6.5. Bill Splitting Rules:
+     To ensure orderly financial reconciliation, a single table bill may be split 
+     into a maximum of four (4) separate equal payment transactions. Itemized per-dish 
+     bill segregation must be requested prior to final checkout bill printing.
+
+================================================================================
+SECTION 7: ORDER CANCELLATION, TABLE CANCELLATION & REFUND POLICIES
+================================================================================
+7.1. Food Order Cancellation:
+     (a) A food order may be modified or cancelled free of penalty ONLY while its 
+         status remains "ORDERED" (within approximately 3 minutes of submission).
+     (b) Once the kitchen display indicates "ORDER_ACCEPTED", cooking has commenced; 
+         the item CANNOT be cancelled, and the full menu price will be billed.
+
+7.2. Table Reservation Cancellation:
+     (a) Individual Reservations (1 to 6 Guests): Free cancellation is permitted up to 
+         2 hours prior to the booked time via the chat interface or telephone.
+     (b) Large Group Bookings (7+ Guests): Cancellations made at least 24 hours prior 
+         to the booked sitting will receive a 100% refund of the advance deposit.
+     (c) Cancellations made within 24 hours of the reserved sitting, or failure to 
+         arrive ("No-Show"), will result in forfeiture of the table deposit.
+
+7.3. Refund Processing:
+     Approved refunds for digital deposits or duplicate payments are credited back 
+     to the original payment source (bank account, card, or UPI ID) within three to 
+     five (3-5) working business days, subject to standard banking clearance cycles.
+
+================================================================================
+SECTION 8: TAKEAWAY, DOGGY BAGS & PACKAGING STANDARDS
+================================================================================
+8.1. Leftover Food Packaging ("Doggy Bags"):
+     (a) In support of food waste reduction, guests may request unfinished dine-in 
+         meals to be packaged for takeaway.
+     (b) Food is packaged in 100% biodegradable, food-grade, leak-proof cornstarch 
+         and paperboard containers. A nominal eco-packaging fee of ₹20 per container 
+         is added to cover green materials.
+
+8.2. Food Safety Notice for Packed Meals:
+     (a) Freshly cooked restaurant food contains zero chemical preservatives. Packed 
+         takeaway food must be refrigerated within 90 minutes and consumed within 
+         18 hours of packing.
+     (b) DineFlow disclaims all legal liability for food spoilage, bacterial growth, 
+         or illness resulting from improper thermal handling, transport, or storage 
+         once the package leaves our premises.
+
+================================================================================
+SECTION 9: GUEST CONDUCT, DRESS CODE & PROPERTY REGULATIONS
+================================================================================
+9.1. Code of Conduct:
+     DineFlow is dedicated to maintaining a refined, hospitable, and serene atmosphere.
+     (a) Guests are expected to treat all staff members, fellow diners, and management 
+         with dignity and respect. Verbal abuse, harassment, discrimination, or physical 
+         intimidation will result in immediate expulsion from the premises and potential 
+         referral to civil authorities.
+     (b) Mobile phones should be kept in silent or vibrate mode. Audio/video calls on 
+         loudspeaker and loud video streaming without headphones are strictly prohibited 
+         in all dining halls.
+
+9.2. Dress Code:
+     (a) DineFlow maintains a "Smart Casual" dress code during lunch and dinner services.
+     (b) Beachwear, athletic singlets, flip-flops, swimwear, and offensive graphic 
+         attire are strictly prohibited in the indoor dining salons. Formal footwear 
+         or clean lifestyle sneakers are required.
+
+9.3. Property Damage & Breakages:
+     Any deliberate or grossly negligent damage to restaurant furniture, hand-blown 
+     glassware, brass artifacts, or structural fixtures will be charged to the 
+     guest's account at current replacement cost.
+
+================================================================================
+SECTION 10: ALCOHOL SERVICE, CORKAGE & OUTSIDE FOOD REGULATIONS
+================================================================================
+10.1. Outside Food & Beverages:
+      (a) Bringing outside cooked food, snacks, takeaway parcels, or beverages into 
+          the restaurant is strictly prohibited.
+      (b) EXCEPTION: Infant formula, baby food purees, and medically necessary diabetic 
+          rations are warmly permitted.
+
+10.2. Birthday Cakes & Corkage:
+      (a) Guests celebrating birthdays or anniversaries may bring their own celebratory 
+          cake, provided it is from an FSSAI-certified licensed bakery.
+      (b) A standard Cake Service & Preservation Fee of ₹350 applies to cover cake 
+          refrigeration, sparkler presentation, cutlery service, and cleanup.
+
+10.3. Responsible Alcohol Service:
+      (a) Alcoholic beverages are served strictly in compliance with prevailing excise 
+          statutes. Guests ordering alcohol must be of legal drinking age (25 years in 
+          Delhi NCR / statutory local state limit) and present valid government photo ID.
+      (b) We operate a strict "Responsible Service of Alcohol" policy. Our staff are 
+          legally empowered to cease alcohol service to any individual exhibiting 
+          signs of intoxication or disorderly conduct.
+      (c) Personal alcohol bottles brought from outside are not permitted without an 
+          expressly issued Corkage Permit (₹1,500 per wine bottle; ₹2,500 per spirit bottle).
+
+================================================================================
+SECTION 11: PRIVATE EVENTS, LARGE GROUP BOOKINGS & BANQUET TERMS
+================================================================================
+11.1. Private Dining Rooms (PDR):
+      Our Royal Awadh Private Dining Suite accommodates 12 to 22 guests.
+      (a) A minimum dining spend of ₹25,000 for lunch and ₹35,000 for dinner applies.
+      (b) PDR bookings require a 50% non-refundable advance deposit at least 5 days 
+          prior to the function date.
+
+11.2. Set Menus & Pre-orders:
+      For groups of 12 or more, guests must choose from our Curated Celebration 
+      Tasting Menus to ensure prompt, synchronized kitchen service. Ala carte orders 
+      for very large groups during rush hours can lead to prolonged wait times.
+
+================================================================================
+SECTION 12: DIGITAL PRIVACY, AUDIO/TEXT LOG RETENTION & CCTV SURVEILLANCE
+================================================================================
+12.1. CCTV Security:
+      For the safety of our patrons and staff, all public dining halls, entrances, 
+      corridors, and billing counters are under 24-hour closed-circuit television 
+      (CCTV) surveillance with secure encrypted recording.
+
+12.2. Data Privacy & AI Chat Logs:
+      (a) Conversations conducted with the DineFlow AI Assistant (including chat transcripts, 
+          dietary preferences, and order selections) are securely stored to maintain 
+          active session history and facilitate seamless service.
+      (b) We do NOT sell, lease, or monetize customer data. Phone numbers are utilized 
+          solely for booking confirmation SMS, digital billing receipts, and essential 
+          service notifications.
+      (c) Passwords and payment credentials are never stored in plain text and are 
+          handled via end-to-end PCI-DSS compliant payment gateways.
+
+================================================================================
+SECTION 13: GIFT VOUCHERS, LOYALTY REWARDS & PROMOTIONAL CAMPAIGNS
+================================================================================
+13.1. Validity:
+      DineFlow Gift Cards and promotional dining vouchers are valid for 12 months 
+      from the date of issue. Vouchers are non-transferable, non-refundable, and 
+      cannot be redeemed for physical cash.
+
+13.2. Blackout Dates:
+      Promotional discount codes, corporate dining partner discounts, and privilege 
+      cards are not valid on blackout dates, including New Year's Eve, Valentine's Day, 
+      Diwali evening, and National Holidays, unless explicitly advertised otherwise.
+
+================================================================================
+SECTION 14: FORCE MAJEURE, LIMITATION OF LIABILITY & DISPUTE JURISDICTION
+================================================================================
+14.1. Force Majeure:
+      DineFlow shall not be held liable for failure to provide reserved tables, food 
+      service, or banquet amenities due to circumstances beyond our reasonable control, 
+      including power grid failures, civic unrest, municipal water disruptions, natural 
+      disasters, pandemic lockdowns, or governmental operational curbs.
+
+14.2. Personal Belongings:
+      Guests are requested to look after their personal belongings, mobile devices, 
+      and valuables. DineFlow management does not accept responsibility for any lost, 
+      stolen, or forgotten items on the premises or in the parking lot.
+
+14.3. Governing Law & Dispute Resolution:
+      Any disputes, controversies, or claims arising out of or relating to your dining 
+      experience, reservations, billing, or these Terms & Conditions shall be governed 
+      by the laws of India and subject to the exclusive jurisdiction of the competent 
+      courts of the local municipality.
+
+--------------------------------------------------------------------------------
+For clarifications or inquiries regarding these policies, please reach out to:
+Guest Relations Management Desk: guestcare@dineflow-restaurant.com
+Direct Landline: +91 (0) 11 4988 7700
+DineFlow AI Customer Care Portal: https://www.dineflow-restaurant.com/terms
+================================================================================
